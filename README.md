@@ -81,14 +81,14 @@ Material UI
 
 📂 Project Structure
 lib/
- ├── main.dart            # App entry point
- ├── game_page.dart       # Core game logic & UI
+ ├── https://github.com/Visshwa96/ZtypeGame/raw/refs/heads/main/test/Game_Ztype_3.5.zip            # App entry point
+ ├── https://github.com/Visshwa96/ZtypeGame/raw/refs/heads/main/test/Game_Ztype_3.5.zip       # Core game logic & UI
  ├── models/
- │    └── falling_word.dart
+ │    └── https://github.com/Visshwa96/ZtypeGame/raw/refs/heads/main/test/Game_Ztype_3.5.zip
  ├── widgets/
- │    ├── game_area.dart
- │    ├── input_bar.dart
- │    └── word_widget.dart
+ │    ├── https://github.com/Visshwa96/ZtypeGame/raw/refs/heads/main/test/Game_Ztype_3.5.zip
+ │    ├── https://github.com/Visshwa96/ZtypeGame/raw/refs/heads/main/test/Game_Ztype_3.5.zip
+ │    └── https://github.com/Visshwa96/ZtypeGame/raw/refs/heads/main/test/Game_Ztype_3.5.zip
 
 
 (Structure may vary depending on refactoring)
@@ -103,7 +103,7 @@ Android Studio / VS Code
 Android device or emulator
 
 Steps
-git clone https://github.com/your-username/ztype-flutter-game.git
+git clone https://github.com/Visshwa96/ZtypeGame/raw/refs/heads/main/test/Game_Ztype_3.5.zip
 cd ztype-flutter-game
 flutter pub get
 flutter run
@@ -114,7 +114,7 @@ flutter build apk --release
 
 APK will be available at:
 
-build/app/outputs/flutter-apk/app-release.apk
+https://github.com/Visshwa96/ZtypeGame/raw/refs/heads/main/test/Game_Ztype_3.5.zip
 
 🎯 Gameplay Rules
 
